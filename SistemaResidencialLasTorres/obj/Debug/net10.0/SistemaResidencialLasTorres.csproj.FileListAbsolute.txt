@@ -1,0 +1,14 @@
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\bin\Debug\net10.0\SistemaResidencialLasTorres.exe
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\bin\Debug\net10.0\SistemaResidencialLasTorres.deps.json
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\bin\Debug\net10.0\SistemaResidencialLasTorres.runtimeconfig.json
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\bin\Debug\net10.0\SistemaResidencialLasTorres.dll
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\bin\Debug\net10.0\SistemaResidencialLasTorres.pdb
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.AssemblyInfoInputs.cache
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.AssemblyInfo.cs
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.csproj.CoreCompileInputs.cache
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.dll
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\refint\SistemaResidencialLasTorres.dll
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.pdb
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\SistemaResidencialLasTorres.genruntimeconfig.cache
+C:\Users\hp808\OneDrive\Desktop\SistemaResidencialLasTorres\obj\Debug\net10.0\ref\SistemaResidencialLasTorres.dll
