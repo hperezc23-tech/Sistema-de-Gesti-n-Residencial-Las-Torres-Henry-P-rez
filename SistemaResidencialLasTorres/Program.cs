@@ -16,7 +16,7 @@ namespace SistemaResidencialLasTorres
                 Console.Clear();
 
 
-
+                Console.Clear();
 
                 Console.Clear();
                 Console.WriteLine("===== SISTEMA RESIDENCIAL LAS TORRES =====");
