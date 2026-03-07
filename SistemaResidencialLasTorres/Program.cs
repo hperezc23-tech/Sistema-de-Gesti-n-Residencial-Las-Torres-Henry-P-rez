@@ -89,6 +89,8 @@ namespace SistemaResidencialLasTorres
                 }
                 return valor;
             } while (true);
+
+            Console.WriteLine("Entrada inválida. Introduzca un número válido.");
         }
     }
 }
