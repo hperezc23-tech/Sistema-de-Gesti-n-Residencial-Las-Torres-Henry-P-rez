@@ -14,6 +14,11 @@ namespace SistemaResidencialLasTorres
             do
             {
                 Console.Clear();
+
+
+
+
+                Console.Clear();
                 Console.WriteLine("===== SISTEMA RESIDENCIAL LAS TORRES =====");
                 Console.WriteLine("1. Registrar Ocupante");
                 Console.WriteLine("2. Consultar Ubicación");
